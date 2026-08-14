@@ -1,0 +1,49 @@
+{
+  "name": "homekeep",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --mode dev",
+    "build": "tsc -b && vite build --mode prod",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@jest/globals": "29.7.0",
+    "@reduxjs/toolkit": "2.5.1",
+    "@tanstack/react-query": "5.59.20",
+    "@tanstack/react-virtual": "3.11.2",
+    "bson": "6.10.4",
+    "clsx": "2.1.1",
+    "lucide-react": "0.474.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-redux": "9.2.0",
+    "react-router-dom": "7.1.5",
+    "tailwind-merge": "3.0.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.46.1",
+    "@testing-library/jest-dom": "6.6.3",
+    "@testing-library/react": "16.0.1",
+    "@testing-library/user-event": "14.6.1",
+    "@types/jest": "29.5.14",
+    "@types/node": "22.13.1",
+    "@types/react": "18.3.18",
+    "@types/react-dom": "18.3.5",
+    "@vitejs/plugin-react": "4.3.4",
+    "autoprefixer": "10.4.20",
+    "jest": "29.7.0",
+    "jest-environment-jsdom": "29.7.0",
+    "postcss": "8.4.35",
+    "tailwindcss": "3.4.1",
+    "ts-jest": "29.2.5",
+    "typescript": "5.6.2",
+    "vite": "6.0.5",
+    "vite-plugin-node-polyfills": "0.23.0"
+  }
+}
